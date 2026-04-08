@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova | Masa Depan Produktivitas Tim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <header id="navbar">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="ph-fill ph-hexagon"></i>
+                    NovaSaaS
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#problem">Solusi</a></li>
+                    <li><a href="#features">Fitur</a></li>
+                    <li><a href="#pricing">Harga</a></li>
+                    <li><a href="#testimonials">Klien</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                        <i class="ph ph-sun"></i>
+                    </button>
+                    <a href="#pricing" class="btn btn-outline">Log in</a>
+                    <a href="#pricing" class="btn btn-primary">Get Started</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="ph ph-list"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="badge">🚀 NovaSaaS v2.0 Telah Rilis</div>
+                <h1>Masa Depan <span class="text-gradient">Produktivitas</span> Tim Anda</h1>
+                <p>Satu platform untuk manajemen proyek, komunikasi tim, dan otomatisasi workflow. Tingkatkan efisiensi kerja tanpa mengorbankan kualitas.</p>
+                <div class="hero-btns">
+                    <a href="#pricing" class="btn btn-primary">
+                        Mulai Trial Gratis
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="ph ph-play-circle"></i>
+                        Book Demo
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-dashboard reveal reveal-delay-2">
+                <div class="dashboard-header">
+                    <div class="dot dot-r"></div>
+                    <div class="dot dot-y"></div>
+                    <div class="dot dot-g"></div>
+                </div>
+                <div class="dashboard-body" style="padding: 0;">
+                    <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&q=80&w=1200" alt="Nova Dashboard Interface" style="width: 100%; display: block; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trusted">
+        <p>Dipercaya oleh tim inovatif di seluruh dunia</p>
+        <div class="logo-slider">
+            <div class="logo-slide">
+                <div class="logo-item"><i class="ph-fill ph-stripe-logo"></i> Stripe</div>
+                <div class="logo-item"><i class="ph-fill ph-figma-logo"></i> Figma</div>
+                <div class="logo-item"><i class="ph-fill ph-github-logo"></i> GitHub</div>
+                <div class="logo-item"><i class="ph-fill ph-slack-logo"></i> Slack</div>
+                <div class="logo-item"><i class="ph-fill ph-discord-logo"></i> Discord</div>
+                <div class="logo-item"><i class="ph-fill ph-reddit-logo"></i> Reddit</div>
+            </div>
+            <div class="logo-slide">
+                <div class="logo-item"><i class="ph-fill ph-stripe-logo"></i> Stripe</div>
+                <div class="logo-item"><i class="ph-fill ph-figma-logo"></i> Figma</div>
+                <div class="logo-item"><i class="ph-fill ph-github-logo"></i> GitHub</div>
+                <div class="logo-item"><i class="ph-fill ph-slack-logo"></i> Slack</div>
+                <div class="logo-item"><i class="ph-fill ph-discord-logo"></i> Discord</div>
+                <div class="logo-item"><i class="ph-fill ph-reddit-logo"></i> Reddit</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="problem-solution">
+        <div class="container">
+            <div class="grid-2">
+                <div class="solution-text reveal">
+                    <div class="badge">Masalah vs Solusi</div>
+                    <h2>Tinggalkan cara lama yang lambat. Beralih ke <span class="text-gradient">sistem cerdas.</span></h2>
+                    <p>Kerja tim seringkali terhambat oleh tools yang terpisah dan komunikasi yang berantakan. NovaSaaS menyatukan semuanya dalam satu tempat.</p>
+                    
+                    <div class="solution-list">
+                        <div class="solution-item">
+                            <div class="icon-box"><i class="ph ph-lightning"></i></div>
+                            <div>
+                                <h4>Kerja 10x Lebih Cepat</h4>
+                                <p>Otomatisasi tugas berulang sehingga tim bisa fokus pada hal kreatif dan strategis.</p>
+                            </div>
+                        </div>
+                        <div class="solution-item">
+                            <div class="icon-box"><i class="ph ph-plugs-connected"></i></div>
+                            <div>
+                                <h4>Integrasi Tanpa Batas</h4>
+                                <p>Terhubung langsung dengan ratusan aplikasi yang sudah Anda gunakan setiap hari.</p>
+                            </div>
+                        </div>
+                        <div class="solution-item">
+                            <div class="icon-box"><i class="ph ph-chart-line-up"></i></div>
+                            <div>
+                                <h4>Analitik Real-time</h4>
+                                <p>Pantau performa proyek dan tim secara real-time dengan dashboard interaktif.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-visual reveal reveal-delay-2">
+                    <div class="visual-bg"></div>
+                    <div class="visual-card" style="padding: 24px;">
+                        <h4 style="margin-bottom: 20px; font-size: 1.125rem; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">Status Sistem Live</h4>
+                        <div style="display: flex; flex-direction: column; gap: 16px;">
+                            
+                            <div style="display: flex; gap: 16px; align-items: center; padding: 16px; background: var(--bg-surface-hover); border-radius: 12px; border: 1px solid var(--border-color);">
+                                <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(124, 58, 237, 0.15); color: var(--primary); display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-database" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <h5 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">Sinkronisasi Database</h5>
+                                    <p style="font-size: 0.8rem; color: var(--text-muted);">Selesai dalam 0.4 detik</p>
+                                </div>
+                                <i class="ph-fill ph-check-circle" style="color: #10B981; font-size: 1.5rem;"></i>
+                            </div>
+
+                            <div style="display: flex; gap: 16px; align-items: center; padding: 16px; background: var(--bg-surface-hover); border-radius: 12px; border: 1px solid var(--border-color); margin-left: 20px;">
+                                <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(59, 130, 246, 0.15); color: var(--secondary); display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-users" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <h5 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">Kolaborasi Tim</h5>
+                                    <p style="font-size: 0.8rem; color: var(--text-muted);">12 anggota online</p>
+                                </div>
+                                <i class="ph-fill ph-check-circle" style="color: #10B981; font-size: 1.5rem;"></i>
+                            </div>
+
+                            <div style="display: flex; gap: 16px; align-items: center; padding: 16px; background: var(--bg-surface-hover); border-radius: 12px; border: 1px solid var(--border-color);">
+                                <div style="width: 44px; height: 44px; border-radius: 10px; background: rgba(245, 158, 11, 0.15); color: #F59E0B; display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-chart-line-up" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div style="flex: 1;">
+                                    <h5 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">Generate Laporan Bulanan</h5>
+                                    <p style="font-size: 0.8rem; color: var(--text-muted);">Sedang memproses data...</p>
+                                </div>
+                                <i class="ph ph-spinner-gap" style="color: #F59E0B; font-size: 1.5rem; animation: spin 1s linear infinite;"></i>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Fitur Kelas Enterprise</h2>
+                <p>Segala yang Anda butuhkan untuk mengelola skala bisnis dari startup kecil hingga perusahaan besar.</p>
+            </div>
+            
+            <div class="features-grid" id="featureCards">
+                <div class="feature-card reveal">
+                    <div class="feature-content">
+                        <i class="ph ph-magic-wand feature-icon"></i>
+                        <h3>Smart Automation</h3>
+                        <p>Buat workflow otomatis tanpa menulis kode. Hubungkan pemicu dengan aksi untuk menghemat ratusan jam kerja.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-content">
+                        <i class="ph ph-lock-key feature-icon"></i>
+                        <h3>Keamanan Tingkat Tinggi</h3>
+                        <p>Data Anda dienkripsi ujung-ke-ujung (E2EE) dengan standar SOC2 dan kepatuhan GDPR penuh.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-content">
+                        <i class="ph ph-users-three feature-icon"></i>
+                        <h3>Kolaborasi Real-time</h3>
+                        <p>Edit dokumen, beri komentar, dan berdiskusi dengan tim dalam satu kanvas tanpa perlu reload halaman.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-content">
+                        <i class="ph ph-cloud-arrow-up feature-icon"></i>
+                        <h3>Cloud Sync Instan</h3>
+                        <p>Bekerja offline dan biarkan NovaSaaS melakukan sinkronisasi otomatis ke cloud saat Anda kembali online.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-content">
+                        <i class="ph ph-chart-pie-slice feature-icon"></i>
+                        <h3>Visual Analytics</h3>
+                        <p>Ubah data mentah menjadi grafik dan laporan yang indah dengan drag-and-drop builder kami.</p>
+                    </div>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-content">
+                        <i class="ph ph-code feature-icon"></i>
+                        <h3>API & Webhooks</h3>
+                        <p>Bangun integrasi kustom dengan dokumentasi RESTful API kami yang sangat lengkap dan developer-friendly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="preview">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Lihat Bagaimana Nova Bekerja</h2>
+                <p>Antarmuka yang bersih dan intuitif, dirancang untuk kecepatan dan kenyamanan mata (Dark Mode didukung).</p>
+            </div>
+            <div class="preview-wrapper reveal reveal-delay-1">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2070" alt="Dashboard Preview" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Harga Transparan, Tanpa Kejutan</h2>
+                <p>Pilih paket yang sesuai dengan ukuran dan kebutuhan tim Anda. Batalkan kapan saja.</p>
+            </div>
+
+            <div class="pricing-toggle reveal">
+                <span class="active" id="monthlyLabel">Bulanan</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="pricingToggleBtn">
+                    <span class="slider"></span>
+                </label>
+                <span id="yearlyLabel">Tahunan (Hemat 20%)</span>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <h3 class="plan-name">Starter</h3>
+                    <div class="plan-price">
+                        $<span class="price-val" data-monthly="0" data-yearly="0">0</span>
+                        <span>/user/bulan</span>
+                    </div>
+                    <p class="plan-desc">Sempurna untuk individu atau tim kecil yang baru memulai.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> Hingga 3 anggota tim</li>
+                        <li><i class="ph-fill ph-check-circle"></i> 5 Project Aktif</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Basic Analytics</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Dukungan Email</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Mulai Gratis</a>
+                </div>
+
+                <div class="pricing-card popular reveal reveal-delay-1">
+                    <div class="popular-badge">Paling Populer</div>
+                    <h3 class="plan-name">Pro</h3>
+                    <div class="plan-price">
+                        $<span class="price-val" data-monthly="15" data-yearly="12">15</span>
+                        <span>/user/bulan</span>
+                    </div>
+                    <p class="plan-desc">Untuk tim yang berkembang dengan kebutuhan kolaborasi tinggi.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> Anggota tim unlimited</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Project tak terbatas</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Advanced Analytics</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Integrasi Premium</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Prioritas Dukungan 24/7</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Coba Pro 14 Hari</a>
+                </div>
+
+                <div class="pricing-card reveal reveal-delay-2">
+                    <h3 class="plan-name">Enterprise</h3>
+                    <div class="plan-price">
+                        $<span class="price-val" data-monthly="59" data-yearly="49">59</span>
+                        <span>/user/bulan</span>
+                    </div>
+                    <p class="plan-desc">Solusi kustom untuk perusahaan besar dengan sekuritas maksimal.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> Segala fitur di Pro</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Dedicated Success Manager</li>
+                        <li><i class="ph-fill ph-check-circle"></i> SLA 99.99% Uptime</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Custom Onboarding</li>
+                        <li><i class="ph-fill ph-check-circle"></i> SSO & Advanced Security</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Hubungi Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Dipercaya oleh Ribuan Profesional</h2>
+                <p>Jangan hanya dengar dari kami. Lihat apa kata mereka yang telah mengubah cara kerjanya.</p>
+            </div>
+
+            <div style="overflow: hidden; padding-bottom: 20px;" class="reveal">
+                <div class="testimonial-slider" id="testiSlider">
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="testimonial-text">"NovaSaaS telah mengubah cara tim engineering kami berkolaborasi. Workflow yang sebelumnya butuh waktu berhari-hari kini selesai dalam hitungan jam. Luar biasa!"</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=150" alt="Sarah Johnson" loading="lazy">
+                            <div class="client-details">
+                                <h4>Sarah Johnson</h4>
+                                <p>VP of Engineering, TechFlow</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="testimonial-text">"UI/UX yang sangat bersih dan tidak membingungkan. Berbeda dengan tools manajemen proyek lain yang terasa berat. Nova sangat cepat dan responsif."</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150" alt="Michael Chen" loading="lazy">
+                            <div class="client-details">
+                                <h4>Michael Chen</h4>
+                                <p>Product Manager, Nexus Design</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Fitur analitik real-time membantu saya memantau KPI secara presisi. Transisi dari platform lama kami ke Nova berjalan sangat mulus berkat tim support."</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=150" alt="David Williams" loading="lazy">
+                            <div class="client-details">
+                                <h4>David Williams</h4>
+                                <p>CEO, StartupHub</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Kami menghemat budget puluhan juta karena tidak perlu lagi berlangganan 5 tools berbeda. Nova menyelesaikan semuanya."</p>
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Elena Rodriguez" loading="lazy">
+                            <div class="client-details">
+                                <h4>Elena Rodriguez</h4>
+                                <p>Operations Director, GlobalScale</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls reveal">
+                <button class="slider-btn" id="prevBtn" aria-label="Previous Testimonial"><i class="ph ph-arrow-left"></i></button>
+                <button class="slider-btn" id="nextBtn" aria-label="Next Testimonial"><i class="ph ph-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee-section">
+        <div class="marquee-content">
+            <div class="marquee-item">Built for modern teams <i class="ph-fill ph-star-four"></i></div>
+            <div class="marquee-item">Trusted by thousands of businesses <i class="ph-fill ph-star-four"></i></div>
+            <div class="marquee-item">Powering the future of productivity <i class="ph-fill ph-star-four"></i></div>
+            <div class="marquee-item">Built for modern teams <i class="ph-fill ph-star-four"></i></div>
+            <div class="marquee-item">Trusted by thousands of businesses <i class="ph-fill ph-star-four"></i></div>
+            <div class="marquee-item">Powering the future of productivity <i class="ph-fill ph-star-four"></i></div>
+        </div>
+    </div>
+
+    <section class="cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>Siap Mengubah Cara Kerja Tim Anda?</h2>
+                <p>Bergabunglah dengan 10,000+ perusahaan yang telah meningkatkan produktivitas mereka menggunakan NovaSaaS. Gratis 14 hari, tanpa kartu kredit.</p>
+                <a href="#pricing" class="btn btn-primary" style="font-size: 1.125rem; padding: 18px 36px;">
+                    Mulai Trial Gratis Sekarang
+                    <i class="ph ph-rocket-launch"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <h3>Mari Berbincang</h3>
+                    <p style="color: var(--text-muted); max-width: 400px;">Punya pertanyaan spesifik tentang implementasi enterprise atau butuh demo langsung? Tim pakar kami siap membantu Anda.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="ph ph-envelope-simple"></i>
+                            <div>
+                                <h5 style="color: var(--text-main); font-size: 1rem;">Email Kami</h5>
+                                <span>hello@novasaas.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph ph-phone"></i>
+                            <div>
+                                <h5 style="color: var(--text-main); font-size: 1rem;">Hubungi Kami</h5>
+                                <span>+62 811 1234 5678</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph ph-map-pin"></i>
+                            <div>
+                                <h5 style="color: var(--text-main); font-size: 1rem;">Kantor Pusat</h5>
+                                <span>Pacific Century Place, Jakarta, ID</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal reveal-delay-1">
+                    <form id="novaContactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Kerja</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan / Kebutuhan Anda</label>
+                            <textarea id="message" class="form-control" placeholder="Ceritakan bagaimana kami bisa membantu tim Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">
+                        <i class="ph-fill ph-hexagon"></i>
+                        NovaSaaS
+                    </a>
+                    <p>Membangun masa depan produktivitas dengan alat cerdas, intuitif, dan cepat untuk tim modern di seluruh dunia.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="ph-fill ph-github-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Produk</h4>
+                    <div class="footer-links">
+                        <a href="#">Fitur Utama</a>
+                        <a href="#">Integrasi</a>
+                        <a href="#">Keamanan</a>
+                        <a href="#">Harga</a>
+                        <a href="#">Changelog</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Perusahaan</h4>
+                    <div class="footer-links">
+                        <a href="#">Tentang Kami</a>
+                        <a href="#">Karir</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Kontak</a>
+                        <a href="#">Mitra</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal & Bantuan</h4>
+                    <div class="footer-links">
+                        <a href="#">Pusat Bantuan</a>
+                        <a href="#">Dokumentasi API</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Status Sistem</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NovaSaaS Technologies. Hak Cipta Dilindungi.</p>
+                <div style="display: flex; gap: 16px;">
+                    <span>ID (Bahasa Indonesia)</span>
+                    <span>System Status: <span style="color: #10B981;">● Online</span></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
